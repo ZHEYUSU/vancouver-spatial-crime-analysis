@@ -6,7 +6,7 @@ An ECON 326 group project at the University of British Columbia exploring the sp
 
 1. Download the original crime and graffiti data from the sources below. Save them as `crimedata_csv_AllNeighbourhoods_AllYears.csv` and `graffiti.xlsx` in the project folder.
 2. Run `data_cleaning.Rmd` in RStudio to generate the cleaned datasets. Required packages: `readxl`, `writexl`, and `tidyverse`.
-3. Run Vancouver Graffiti Breakins.rmd for spatial matching, regression analysis, visualization, and model diagnostics. Required packages: readxl, tidyverse, sf, knitr, broom, sandwich, lmtest, and modelsummary.
+3. Run `Vancouver Graffiti Breakins.rmd` for spatial matching, regression analysis, visualization, and model diagnostics. Required packages: readxl, tidyverse, sf, knitr, broom, sandwich, lmtest, and modelsummary.
 
 The cleaned files are included, so you can skip steps 1–2 to use them directly. Current source downloads may differ from the original snapshots.
 
